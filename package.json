@@ -1,0 +1,16 @@
+{
+  "name": "helloitsme",
+  "version": "1.0.0",
+  "description": "HumanProof – Soulbound human verification SBT",
+  "scripts": {
+    "test": "npx hardhat test"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.27.1"
+  }
+}
